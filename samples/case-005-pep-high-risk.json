@@ -1,0 +1,17 @@
+{
+  "id": "case-005",
+  "title": "PEP with cash-intensive business - enhanced due diligence",
+  "customerType": "business",
+  "customer": { "fullName": "Meera Raghavan", "dateOfBirth": "1979-12-09", "nationality": "IN", "pan": "DLRPR6612H", "email": "meera@raghavan-jewels.example.test", "phone": "+91 90000 55555" },
+  "address": { "line1": "14 Zaveri Bazaar", "city": "Mumbai", "postcode": "400002", "country": "IN" },
+  "employment": { "status": "director", "employerOrCompany": "Raghavan Jewels Pvt Ltd", "annualIncome": 6000000, "companyRegistrationNumber": "U36911MH2012PTC123456", "incorporationDate": "2012-03-19", "industry": "Jewellery retail" },
+  "documents": [
+    { "type": "passport", "nameOnDocument": "Meera Raghavan", "number": "P4433221", "dateOfBirth": "1979-12-09", "issueDate": "2022-08-01", "expiryDate": "2032-07-31" },
+    { "type": "pan_card", "nameOnDocument": "Meera Raghavan", "number": "DLRPR6612H", "dateOfBirth": "1979-12-09" },
+    { "type": "incorporation_certificate", "nameOnDocument": "Raghavan Jewels Pvt Ltd", "number": "U36911MH2012PTC123456", "issueDate": "2012-03-19" },
+    { "type": "gst_certificate", "nameOnDocument": "Raghavan Jewels Pvt Ltd", "number": "27DLRPR6612H1Z2", "issueDate": "2017-07-01" },
+    { "type": "board_resolution", "nameOnDocument": "Raghavan Jewels Pvt Ltd", "issueDate": "2026-11-01" },
+    { "type": "bank_statement", "nameOnDocument": "Raghavan Jewels Pvt Ltd", "addressOnDocument": "14 Zaveri Bazaar, Mumbai 400002", "issueDate": "2026-11-30" }
+  ],
+  "riskIndicators": { "pep": true, "sanctionsMatch": false, "adverseMedia": false, "highRiskJurisdiction": false, "cashIntensiveBusiness": true, "expectedMonthlyVolume": 12000000 }
+}

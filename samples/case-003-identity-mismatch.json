@@ -1,0 +1,14 @@
+{
+  "id": "case-003",
+  "title": "Individual - name and date-of-birth mismatch",
+  "customerType": "individual",
+  "customer": { "fullName": "Rahul K. Varma", "dateOfBirth": "1989-01-15", "nationality": "IN", "pan": "CXVPV2290M", "email": "rahul.varma@example.test", "phone": "+91 90000 33333" },
+  "address": { "line1": "22 Park Street", "city": "Kolkata", "postcode": "700016", "country": "IN" },
+  "employment": { "status": "self_employed", "occupation": "Consultant", "annualIncome": 1800000 },
+  "documents": [
+    { "type": "passport", "nameOnDocument": "Rahul Verma", "number": "M5551234", "dateOfBirth": "1989-01-15", "issueDate": "2019-03-01", "expiryDate": "2029-02-28" },
+    { "type": "pan_card", "nameOnDocument": "Rahul Kumar Varma", "number": "CXVPV2290M", "dateOfBirth": "1989-05-01" },
+    { "type": "utility_bill", "nameOnDocument": "Rahul K. Varma", "addressOnDocument": "41 Camac Street, Kolkata 700017", "issueDate": "2026-09-12" }
+  ],
+  "riskIndicators": { "pep": false, "sanctionsMatch": false, "adverseMedia": false, "highRiskJurisdiction": false, "cashIntensiveBusiness": false, "expectedMonthlyVolume": 200000 }
+}

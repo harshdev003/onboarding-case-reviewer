@@ -1,0 +1,15 @@
+{
+  "id": "case-002",
+  "title": "SME director - missing and expired documents",
+  "customerType": "business",
+  "customer": { "fullName": "Arjun Bhatia", "dateOfBirth": "1984-11-03", "nationality": "IN", "pan": "BQRPB7310K", "email": "arjun@bhatia-logistics.example.test", "phone": "+91 90000 22222" },
+  "address": { "line1": "Unit 7, Okhla Industrial Estate Phase II", "city": "New Delhi", "postcode": "110020", "country": "IN" },
+  "employment": { "status": "director", "employerOrCompany": "Bhatia Logistics Pvt Ltd", "annualIncome": 9500000, "companyRegistrationNumber": "U63090DL2015PTC281234", "incorporationDate": "2015-07-14", "industry": "Freight and logistics" },
+  "documents": [
+    { "type": "passport", "nameOnDocument": "Arjun Bhatia", "number": "K7654321", "dateOfBirth": "1984-11-03", "issueDate": "2016-02-10", "expiryDate": "2026-02-09" },
+    { "type": "pan_card", "nameOnDocument": "Arjun Bhatia", "number": "BQRPB7310K", "dateOfBirth": "1984-11-03" },
+    { "type": "incorporation_certificate", "nameOnDocument": "Bhatia Logistics Pvt Ltd", "number": "U63090DL2015PTC281234", "issueDate": "2015-07-14" },
+    { "type": "bank_statement", "nameOnDocument": "Bhatia Logistics Pvt Ltd", "addressOnDocument": "Unit 7, Okhla Industrial Estate Phase II, New Delhi 110020", "issueDate": "2026-10-31" }
+  ],
+  "riskIndicators": { "pep": false, "sanctionsMatch": false, "adverseMedia": false, "highRiskJurisdiction": false, "cashIntensiveBusiness": false, "expectedMonthlyVolume": 4000000 }
+}

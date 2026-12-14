@@ -1,0 +1,13 @@
+{
+  "id": "case-004",
+  "title": "Individual - sanctions screening match",
+  "customerType": "individual",
+  "customer": { "fullName": "Viktor Ostrander", "dateOfBirth": "1975-08-30", "nationality": "XX", "email": "v.ostrander@example.test", "phone": "+44 7000 444444" },
+  "address": { "line1": "5 Harbour View", "city": "Mumbai", "postcode": "400005", "country": "IN" },
+  "employment": { "status": "director", "employerOrCompany": "Ostrander Trading FZE", "annualIncome": 30000000, "industry": "Commodity trading" },
+  "documents": [
+    { "type": "passport", "nameOnDocument": "Viktor Ostrander", "number": "XX9988776", "dateOfBirth": "1975-08-30", "issueDate": "2021-01-05", "expiryDate": "2031-01-04" },
+    { "type": "utility_bill", "nameOnDocument": "Viktor Ostrander", "addressOnDocument": "5 Harbour View, Mumbai 400005", "issueDate": "2026-11-20" }
+  ],
+  "riskIndicators": { "pep": false, "sanctionsMatch": true, "adverseMedia": true, "highRiskJurisdiction": true, "cashIntensiveBusiness": false, "expectedMonthlyVolume": 25000000 }
+}

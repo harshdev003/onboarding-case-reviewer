@@ -1,0 +1,14 @@
+{
+  "id": "case-001",
+  "title": "Salaried individual - clean profile",
+  "customerType": "individual",
+  "customer": { "fullName": "Priya Menon", "dateOfBirth": "1991-04-22", "nationality": "IN", "pan": "AKMPM4821Q", "email": "priya.menon@example.test", "phone": "+91 90000 11111" },
+  "address": { "line1": "Flat 12B, Lakeview Residency, HSR Layout", "city": "Bengaluru", "postcode": "560102", "country": "IN" },
+  "employment": { "status": "employed", "employerOrCompany": "Northwind Software Pvt Ltd", "occupation": "Software Engineer", "annualIncome": 2400000 },
+  "documents": [
+    { "type": "passport", "nameOnDocument": "Priya Menon", "number": "Z1234567", "dateOfBirth": "1991-04-22", "issueDate": "2020-06-01", "expiryDate": "2030-05-31" },
+    { "type": "pan_card", "nameOnDocument": "Priya Menon", "number": "AKMPM4821Q", "dateOfBirth": "1991-04-22" },
+    { "type": "utility_bill", "nameOnDocument": "Priya Menon", "addressOnDocument": "Flat 12B, Lakeview Residency, HSR Layout, Bengaluru 560102", "issueDate": "2026-11-05" }
+  ],
+  "riskIndicators": { "pep": false, "sanctionsMatch": false, "adverseMedia": false, "highRiskJurisdiction": false, "cashIntensiveBusiness": false, "expectedMonthlyVolume": 150000 }
+}
